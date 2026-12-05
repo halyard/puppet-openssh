@@ -14,7 +14,7 @@ class openssh::systemd {
   package { $package_name: }
 
   -> exec { '/usr/bin/ssh-keygen -A':
-    creates => '/etc/ssh/ssh_host_ed25519_key.pub',
+    creates => '/etc/ssh/ssh_host_mldsa44_ed25519_key.pub',
   }
 
   -> file { '/etc/ssh/sshd_config':
